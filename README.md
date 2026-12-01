@@ -6,6 +6,8 @@ A songwriting and recording notepad for LUNA. Write and save lyrics by timeline 
 
 ## Install
 
+Lyrics opens beside the LUNA timeline, where you can edit and follow the words of your song.
+
 1. Download `Lyrics.lunaaddon` from the Assets section of the [latest release](https://github.com/IndaloRider/Lyrics/releases/latest).
 2. Double-click the downloaded file to install it in LUNA.
 3. Open a session and choose **Add Ons → Browsers → Lyrics**.
